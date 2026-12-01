@@ -4,7 +4,7 @@ An interactive Streamlit web application that loads the saved scikit-learn regre
 
 > **Educational-Use Disclaimer (Synthetic Data):** This application uses a machine learning model trained on the instructor-provided `S2_rice_yield_western_visayas.csv` synthetic dataset for CS 105. Predictions and explanations are strictly for classroom demonstration and scenario exploration and must **not** be used for real-world farming, financial, or agricultural policy decisions.
 
-**Public App Link:** _Deploy to Streamlit Community Cloud using the instructions below and paste your live `https://<your-app>.streamlit.app` URL here._
+**Public App Link:** [https://cs105-rice-yield-app.streamlit.app/](https://cs105-rice-yield-app.streamlit.app/)
 
 ---
 
@@ -139,7 +139,20 @@ The test suite verifies:
    - **Branch:** `main`
    - **Main file path:** `app.py`
 4. Open **Advanced settings** and choose **Python 3.12** or **Python 3.13** (both have prebuilt Linux wheels for `scikit-learn==1.8.0`).
-5. Click **Deploy!** Wait 1–2 minutes for dependencies to install, verify both pages load cleanly, and copy the resulting `https://<your-app>.streamlit.app` URL into the top of this README and your project submission.
+5. Click **Deploy!** Wait 1–2 minutes for dependencies to install and verify both pages load cleanly at [https://cs105-rice-yield-app.streamlit.app/](https://cs105-rice-yield-app.streamlit.app/).
+
+---
+
+## Group Member Contributions
+
+| Group Member | Contribution | Primary Deliverables / Artifacts | Share (%) |
+| --- | --- | --- | --- |
+| Bobby Jr Balicbalic | Data exploration and preparation and proposal preparation | `S2_rice_yield_western_visayas.csv` EDA, preprocessing design, project proposal (`Western_Visayas_Rice_Yield.ipynb`) | 16.6% |
+| Myke Danielle Mecha | Data exploration and preparation | Exploratory data analysis, missing-value & outlier inspection, feature preparation (`Western_Visayas_Rice_Yield.ipynb`) | 17% |
+| Daniel Catedrilla | Model training and evaluation | Cross-validation comparison, hyperparameter tuning, held-out evaluation (`Western_Visayas_Rice_Yield.ipynb`, `Artifacts/rice_yield_pipeline.joblib`) | 16.6% |
+| Julian Miguel Verbal | Model training and evaluation | Model evaluation metrics, permutation importance, pipeline serialization & verification (`Western_Visayas_Rice_Yield.ipynb`, `Artifacts/rice_yield_pipeline.joblib`) | 16.6% |
+| Jerian Josh C. Palencia | Web App and Deployment | Streamlit multi-page web app, input validation, prediction explanations, documentation & demo setup (`app.py`, `views/`, `src/`, `DEMO_SETUP.md`) | 16.6% |
+| Nathaniel S. Licera | Web App and Deployment | Streamlit multi-page web app, pipeline integration, automated tests, deployment & repository hosting (`app.py`, `src/`, `tests/`, `requirements.txt`, Streamlit Cloud) | 16.6% |
 
 ---
 

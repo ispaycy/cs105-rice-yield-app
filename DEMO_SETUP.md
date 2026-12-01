@@ -6,7 +6,7 @@ This guide prepares a smooth **3–5 minute live demonstration** of the Western 
 
 ## 1. Pre-Demo Checklist (5 Minutes Before Presenting)
 
-1. **Primary URL (Deployed App):** Open your Streamlit Community Cloud URL in a browser tab so the app is already awake (Streamlit Cloud apps can sleep after inactivity).
+1. **Primary URL (Deployed App):** Open [https://cs105-rice-yield-app.streamlit.app/](https://cs105-rice-yield-app.streamlit.app/) in a browser tab so the app is already awake (Streamlit Cloud apps can sleep after inactivity).
 2. **Local Backup (Offline Safety Net):** Start a local instance just in case classroom Wi-Fi drops:
    ```powershell
    .\.venv\Scripts\Activate.ps1
