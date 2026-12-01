@@ -1,0 +1,20 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter & OS artifacts
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Local secrets (never commit Streamlit secrets)
+.streamlit/secrets.toml

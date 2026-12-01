@@ -1,0 +1,7 @@
+# Pinned to scikit-learn 1.8.0 and NumPy 2.x to match Artifacts/rice_yield_pipeline.joblib
+streamlit>=1.50.0,<2.0.0
+scikit-learn==1.8.0
+joblib>=1.4.0,<2.0.0
+pandas>=2.2.0,<4.0.0
+numpy>=2.0.0,<3.0.0
+plotly>=5.24.0,<8.0.0
